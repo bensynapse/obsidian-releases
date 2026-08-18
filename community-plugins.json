@@ -46996,5 +46996,12 @@
     "author": "Pavel Litvinov",
     "description": "Create, find, read, and update notes, tags, frontmatter, and vault metadata. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "pavel-litvinov/obsidian_chat_gpt_plugin"
+  },
+  {
+    "id": "live-tennis",
+    "name": "Live Tennis",
+    "author": "Live Tennis API",
+    "description": "Embed live tennis scores and head-to-head records in notes, and freeze match snapshots or player profiles into permanent markdown, powered by the Live Tennis API.",
+    "repo": "livetennisapi/obsidian-live-tennis"
   }
 ]
